@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "learn-music-by-listening"
-version = "1.0.0"
+version = "2.0.0"
 description = "Learn Music By Listening - Educational music player with facts"
 readme = "README.md"
 requires-python = ">=3.8"
