@@ -3,7 +3,7 @@ requires = [ "hatchling",]
 build-backend = "hatchling.build"
 
 [project]
-name = "lmbl"
+name = "learn-music-by-listening"
 version = "1.0.0"
 description = "Learn Music By Listening - Educational music player with facts"
 readme = "README.md"
@@ -26,9 +26,9 @@ lmbl = "lmbl.main:main"
 lmbl-generate = "generate_facts:main"
 
 [project.urls]
-Homepage = "https://github.com/yourusername/lmbl"
-Repository = "https://github.com/yourusername/lmbl"
-Issues = "https://github.com/yourusername/lmbl/issues"
+Homepage = "https://github.com/talwrii/lmbl"
+Repository = "https://github.com/talwrii/lmbl"
+Issues = "https://github.com/talwrii/lmbl/issues"
 
 [tool.black]
 line-length = 100
