@@ -1,44 +1,25 @@
 [build-system]
-requires = ["hatchling"]
+requires = [ "hatchling",]
 build-backend = "hatchling.build"
 
 [project]
 name = "lmbl"
-version = "0.1.0"
+version = "1.0.0"
 description = "Learn Music By Listening - Educational music player with facts"
 readme = "README.md"
 requires-python = ">=3.8"
-license = {text = "MIT"}
-authors = [
-    {name = "Your Name", email = "your.email@example.com"},
-]
-keywords = ["music", "education", "learning", "youtube", "chord-progressions"]
-classifiers = [
-    "Development Status :: 3 - Alpha",
-    "Intended Audience :: Education",
-    "Topic :: Multimedia :: Sound/Audio :: Players",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
-    "Programming Language :: Python :: 3.9",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-]
+keywords = [ "music", "education", "learning", "youtube", "chord-progressions",]
+classifiers = [ "Development Status :: 3 - Alpha", "Intended Audience :: Education", "Topic :: Multimedia :: Sound/Audio :: Players", "Programming Language :: Python :: 3", "Programming Language :: Python :: 3.8", "Programming Language :: Python :: 3.9", "Programming Language :: Python :: 3.10", "Programming Language :: Python :: 3.11", "Programming Language :: Python :: 3.12",]
+dependencies = [ "yt-dlp>=2023.0.0", "pygame>=2.0.0", "plyer>=2.0.0", "pynput>=1.7.0", "anthropic>=0.18.0",]
+[[project.authors]]
+name = "@readwithai"
+email = "talwrii@gmail.com"
 
-dependencies = [
-    "yt-dlp>=2023.0.0",
-    "pygame>=2.0.0",
-    "plyer>=2.0.0",
-    "pynput>=1.7.0",
-    "anthropic>=0.18.0",
-]
+[project.license]
+text = "MIT"
 
 [project.optional-dependencies]
-dev = [
-    "pytest>=7.0.0",
-    "black>=23.0.0",
-    "ruff>=0.1.0",
-]
+dev = [ "pytest>=7.0.0", "black>=23.0.0", "ruff>=0.1.0",]
 
 [project.scripts]
 lmbl = "lmbl.main:main"
@@ -49,14 +30,14 @@ Homepage = "https://github.com/yourusername/lmbl"
 Repository = "https://github.com/yourusername/lmbl"
 Issues = "https://github.com/yourusername/lmbl/issues"
 
-[tool.hatch.build.targets.wheel]
-packages = ["."]
-
 [tool.black]
 line-length = 100
-target-version = ['py38']
+target-version = [ "py38",]
 
 [tool.ruff]
 line-length = 100
 target-version = "py38"
-select = ["E", "F", "W", "I"]
+select = [ "E", "F", "W", "I",]
+
+[tool.hatch.build.targets.wheel]
+packages = [ ".",]
